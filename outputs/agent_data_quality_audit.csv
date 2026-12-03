@@ -1,0 +1,7 @@
+Issue,Dimension,Column,Rows Affected
+Duplicate transactions,Uniqueness,txn_id,12
+Missing transaction amounts,Completeness,amount,22
+Invalid amount values,Validity,amount,0
+Inconsistent transaction types,Consistency,txn_type,384
+Unknown agent identifiers,Accuracy,agent_id,8
+Inconsistent date formats,Consistency,txn_date,5

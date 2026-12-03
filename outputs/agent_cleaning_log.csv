@@ -1,0 +1,8 @@
+Cleaning Action,Rows Affected
+Removed duplicate transactions,12
+Standardised transaction types,0
+Imputed missing or invalid amounts using median,20
+Standardised transaction dates,0
+Flagged transaction amount outliers using IQR,53
+Identified unknown agent records,7
+Final cleaned transaction records,600
